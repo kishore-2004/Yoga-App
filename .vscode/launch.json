@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-YogaAttendanceApplication<attendance>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.yoga.attendance.YogaAttendanceApplication",
+            "projectName": "attendance",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
